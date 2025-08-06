@@ -2,6 +2,12 @@
 
 A simple Web3.js-based wallet interface for sending and receiving ETH, integrated into the existing React application.
 
+## Quick Access
+
+🚀 **Start the app and go to:** `http://localhost:3000/wallet`
+
+Or use the "Wallet" link in the navigation menu after starting the server with `npm start`.
+
 ## Features
 
 - **Connect MetaMask**: Connect your MetaMask wallet to the application
@@ -19,8 +25,29 @@ A simple Web3.js-based wallet interface for sending and receiving ETH, integrate
 ## How to Use
 
 ### 1. Access the Wallet
-- Navigate to `/wallet` in your browser
-- Or click the "Wallet" link in the navigation menu
+
+There are two ways to access the wallet interface:
+
+**Method 1: Direct URL Navigation**
+- Start your development server: `npm start`
+- Open your browser and navigate to: `http://localhost:3000/wallet`
+
+**Method 2: Navigation Menu**
+- Start your development server: `npm start`
+- Open your browser and go to: `http://localhost:3000`
+- Click the "Wallet" link in the top navigation menu
+
+**Quick Start Guide:**
+```bash
+# 1. Install dependencies (if not already done)
+npm install
+
+# 2. Start the development server
+npm start
+
+# 3. Open browser to http://localhost:3000/wallet
+# OR click "Wallet" in the navigation menu
+```
 
 ### 2. Connect Your Wallet
 - Click "Connect MetaMask" button
@@ -74,10 +101,20 @@ A simple Web3.js-based wallet interface for sending and receiving ETH, integrate
 
 ## Development
 
+### Project Structure
 The wallet interface consists of:
 - `src/components/wallet/Wallet.js` - Main wallet component
-- `src/components/wallet/Wallet.css` - Wallet styling
+- `src/components/wallet/Wallet.css` - Wallet styling  
 - `src/pages/wallet/index.js` - Wallet page wrapper
+- `src/App.js` - Updated with `/wallet` route
+- `src/components/header/index.js` - Updated with "Wallet" navigation link
+
+### Integration Details
+The wallet has been fully integrated into your existing React application:
+1. **Route added** to `src/App.js` for `/wallet` path
+2. **Navigation link** added to the header component
+3. **Responsive design** that matches your app's styling
+4. **Professional UI** with dark theme and black borders
 
 ## Future Enhancements
 
